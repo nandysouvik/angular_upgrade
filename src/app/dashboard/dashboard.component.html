@@ -1,0 +1,17 @@
+<div class="dashboard">
+  <h2>Dashboard Overview</h2>
+
+  <section class="stats">
+    <app-stats-card
+      *ngFor="let s of stats$ | async"
+      [label]="s.label"
+      [value]="s.value"
+    >
+    </app-stats-card>
+  </section>
+
+  <app-chart-widget></app-chart-widget>
+
+  <!-- ✅ fixed -->
+  <app-recent-list [items]="recent$ | async"></app-recent-list>
+</div>

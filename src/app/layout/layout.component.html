@@ -1,0 +1,27 @@
+<div
+  class="layout"
+  [class.dark]="(uiState$ | async)?.dark"
+  [class.collapsed]="(uiState$ | async)?.sidebarCollapsed"
+>
+  <header>
+    <button class="menu-btn" (click)="toggleSidebar()">☰</button>
+    <h1>BizViz Dashboard</h1>
+    <div class="controls">
+      <button (click)="toggleDark()">
+        {{ (uiState$ | async)?.dark ? "☀️ Light" : "🌙 Dark" }}
+      </button>
+    </div>
+  </header>
+
+  <aside>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/reports" routerLinkActive="active">Reports</a>
+      <a routerLink="/settings" routerLinkActive="active">Settings</a>
+    </nav>
+  </aside>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>

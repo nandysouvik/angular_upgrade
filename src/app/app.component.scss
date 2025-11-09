@@ -1,0 +1,41 @@
+/* app.component.scss */
+
+.app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f6fa;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.topbar {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+  h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+  }
+
+  .version {
+    font-size: 0.9rem;
+    opacity: 0.85;
+  }
+}
+
+footer {
+  text-align: center;
+  margin-top: auto;
+  padding: 0.6rem 1rem;
+  background-color: #e9ecef;
+  color: #555;
+  font-size: 0.85rem;
+  border-top: 1px solid #ccc;
+}
